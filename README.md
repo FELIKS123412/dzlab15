@@ -28,7 +28,7 @@
    
 ### Блок-схема
 
-![Блок-схема](Lab15_AlgSchema.png)
+![Блок-схема](Lab15i_AlgSchema.png)
 
 
 ---
